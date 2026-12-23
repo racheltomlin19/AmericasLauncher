@@ -100,7 +100,7 @@ code {
 .install { padding: 64px 0; border-top: 1px solid var(--line); background: var(--bg2); }
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .step { display: flex; gap: 14px; border: 1px solid var(--line); border-radius: 12px; padding: 18px; background: var(--panel); }
-.step b {
+.step > b {
   flex: 0 0 34px; height: 34px; display: grid; place-items: center;
   background: var(--accent); color: #17130a; border-radius: 9px; font-size: 1rem;
 }
