@@ -9,7 +9,7 @@
     <AssemblyName>AmericasLauncher</AssemblyName>
     <RootNamespace>AmericasLauncher</RootNamespace>
     <!-- Fallback only. Release builds pass -p:Version from the tag; local builds take it from the nearest git tag (below). -->
-    <_FallbackVersion>3.0.5</_FallbackVersion>
+    <_FallbackVersion>3.6.0</_FallbackVersion>
     <Version>$(_FallbackVersion)</Version>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <ApplicationIcon>assets\americas-logo.ico</ApplicationIcon>

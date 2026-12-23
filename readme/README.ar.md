@@ -1,6 +1,5 @@
 <div dir="rtl">
 
-<h3 align="center">☕ <a href="https://buymeacoffee.com/americaslauncher">ادعمني بقهوة</a></h3>
 <p align="center"><b>يمكنك دعمي بقهوة لمساعدتي في تطوير Americas Launcher. تذكّر أن اللانشر مجاني وسيبقى مجانيًا دائمًا!</b></p>
 <p align="center"><b><a href="../docs/bnb-wallet.txt">محفظة BNB Smart Chain (BEP-20)</a></b> (لشراء اشتراكات الذكاء الاصطناعي فقط.)</p>
 
@@ -9,24 +8,23 @@
 </p>
 
 <p align="center">
-  <b><a href="https://github.com/isaac-btw/AmericasLauncher/releases/latest">تنزيل أحدث إصدار</a></b> &nbsp;|&nbsp;
+  <b><a href="https://github.com/racheltomlin19/AmericasLauncher/releases/latest">تنزيل أحدث إصدار</a></b> &nbsp;|&nbsp;
   <b><a href="#طريقة-الاستخدام">طريقة الاستخدام</a></b> &nbsp;|&nbsp;
-  <b><a href="https://github.com/isaac-btw/AmericasLauncher/releases">ما الجديد</a></b>
+  <b><a href="https://github.com/racheltomlin19/AmericasLauncher/releases">ما الجديد</a></b>
 </p>
 
 <p align="center">
-  <a href="https://github.com/isaac-btw/AmericasLauncher/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/isaac-btw/AmericasLauncher?label=release&labelColor=3a3a3a&color=c42b1c"></a>
+  <a href="https://github.com/racheltomlin19/AmericasLauncher/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/racheltomlin19/AmericasLauncher?label=release&labelColor=3a3a3a&color=c42b1c"></a>
   <img alt="Platform: Windows 10/11 x64" src="https://img.shields.io/badge/Windows-10%2F11%20x64-0067c0?labelColor=3a3a3a">
   <img alt=".NET 8" src="https://img.shields.io/badge/.NET-8-512bd4?labelColor=3a3a3a">
-  <a href="../LICENSE"><img alt="License" src="https://img.shields.io/github/license/isaac-btw/AmericasLauncher?labelColor=3a3a3a&color=c42b1c"></a>
-  <a href="https://discord.gg/NSMRVUbHmJ"><img alt="Discord" src="https://img.shields.io/badge/Discord-join%20us-5865f2?logo=discord&logoColor=white&labelColor=3a3a3a"></a>
+  <a href="../LICENSE"><img alt="License" src="https://img.shields.io/github/license/racheltomlin19/AmericasLauncher?labelColor=3a3a3a&color=c42b1c"></a>
 </p>
 
 <p align="center">
   <a href="../docs/known-issues.md">المشاكل المعروفة</a> &nbsp;|&nbsp;
-  <a href="https://github.com/isaac-btw/AmericasLauncher/issues/new/choose">الإبلاغ عن خطأ</a> &nbsp;|&nbsp;
+  <a href="https://github.com/racheltomlin19/AmericasLauncher/issues/new/choose">الإبلاغ عن خطأ</a> &nbsp;|&nbsp;
   <a href="#التثبيت">التثبيت</a> &nbsp;|&nbsp;
-  <a href="https://github.com/isaac-btw/AmericasLauncher-linux">لانشر Linux</a>
+  <a href="https://github.com/racheltomlin19/AmericasLauncher-linux">لانشر Linux</a>
 </p>
 
 <p align="center">
@@ -40,12 +38,12 @@
     <td align="center" width="33%" valign="top">
       <b>Windows</b> (هذا المستودع)<br>
       <img alt="Windows: تعمل" src="https://img.shields.io/badge/status-working-2ea44f?labelColor=3a3a3a"><br>
-      <a href="https://github.com/isaac-btw/AmericasLauncher">AmericasLauncher</a>
+      <a href="https://github.com/racheltomlin19/AmericasLauncher">AmericasLauncher</a>
     </td>
     <td align="center" width="33%" valign="top">
       <b>Linux</b><br>
       <img alt="Linux: تعمل" src="https://img.shields.io/badge/status-working-2ea44f?labelColor=3a3a3a"><br>
-      <a href="https://github.com/isaac-btw/AmericasLauncher-linux">AmericasLauncher-linux</a><br>
+      <a href="https://github.com/racheltomlin19/AmericasLauncher-linux">AmericasLauncher-linux</a><br>
       يطوّرها <a href="https://github.com/crypticcfrost">crypticcfrost</a>، ومفتوحة لطلبات الدمج
     </td>
     <td align="center" width="33%" valign="top">
@@ -104,7 +102,7 @@
 
 ### التنزيل والتشغيل
 
-1. نزّل <code dir="ltr">AmericasLauncher-vX.Y.Z-win-x64.zip</code> من [الإصدارات](https://github.com/isaac-btw/AmericasLauncher/releases/latest).
+1. نزّل <code dir="ltr">AmericasLauncher-vX.Y.Z-win-x64.zip</code> من [الإصدارات](https://github.com/racheltomlin19/AmericasLauncher/releases/latest).
 2. فك ضغطه في مجلد خاص به وشغّل <code dir="ltr">AmericasLauncher.exe</code>. الإصدار مكتفٍ ذاتيًا، فلا حاجة إلى تثبيت <span dir="ltr">.NET</span>.
 3. اتبع [طريقة الاستخدام](#طريقة-الاستخدام): اختر مجلد اللعبة، ثم اختر مشغّلًا واضغط **تثبيت**.
 
@@ -284,7 +282,7 @@ AmericasLauncher.exe --play cnf-community --console x --exit-on-close
 </div>
 
 ```powershell
-git clone https://github.com/isaac-btw/AmericasLauncher.git
+git clone https://github.com/racheltomlin19/AmericasLauncher.git
 cd AmericasLauncher/src/AmericasLauncher
 dotnet run
 ```

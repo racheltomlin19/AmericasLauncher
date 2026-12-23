@@ -42,7 +42,7 @@ public sealed class LauncherUpdateService
         return v == null ? "0.0.0" : $"{v.Major}.{v.Minor}.{Math.Max(v.Build, 0)}";
     }
 
-    private const string Repo = "isaac-btw/AmericasLauncher";
+    private const string Repo = "racheltomlin19/AmericasLauncher";
     private const string LatestReleaseApi = $"https://api.github.com/repos/{Repo}/releases/latest";
 
     /// <summary>
@@ -53,7 +53,7 @@ public sealed class LauncherUpdateService
     private const string LatestReleasePage = $"https://github.com/{Repo}/releases/latest";
 
     /// <summary>Mirror of the same repository, used when GitHub cannot be reached or the repository is unavailable (451).</summary>
-    private const string MirrorLatestReleaseApi = "https://git.gtahub.st/api/v1/repos/github/isaac-btw--AmericasLauncher/releases/latest";
+    private const string MirrorLatestReleaseApi = "https://git.gtahub.st/api/v1/repos/github/racheltomlin19--AmericasLauncher/releases/latest";
 
     private const string ExeName = "AmericasLauncher.exe";
     private const string OldSuffix = ".update-old";

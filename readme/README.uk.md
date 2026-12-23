@@ -1,4 +1,3 @@
-<h1 align="center">☕ <a href="https://buymeacoffee.com/americaslauncher"><b>ПОЧАСТУЙТЕ МЕНЕ КАВОЮ</b></a></h1>
 <p align="center"><b>Ви можете пригостити мене кавою, щоб підтримати та розвивати Americas Launcher. Пам'ятайте: лаунчер безкоштовний і завжди таким залишиться!</b></p>
 
 [English](../README.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [Español](README.es.md) | [Italiano](README.it.md) | [Polski](README.pl.md) | [Português (BR)](README.pt-BR.md) | [हिन्दी](README.hi.md) | **Українська** | [Français](README.fr.md) | [ไทย](README.th.md) | [العربية](README.ar.md)
@@ -175,7 +174,7 @@
 ## Збірка лаунчера
 
 ```powershell
-git clone https://github.com/isaac-btw/AmericasLauncher.git
+git clone https://github.com/racheltomlin19/AmericasLauncher.git
 cd AmericasLauncher/src/AmericasLauncher
 dotnet run
 ```

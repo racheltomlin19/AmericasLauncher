@@ -4,8 +4,8 @@ Thank you for helping with Americas Launcher. A few habits keep the work from co
 
 ## Before you start
 
-- **Look for the issue.** Search the [issues](https://github.com/isaac-btw/AmericasLauncher/issues) and the [open pull requests](https://github.com/isaac-btw/AmericasLauncher/pulls). If someone is already on it, help there.
-- **Say that you are on it.** Comment on the issue (or open a draft pull request) and post the link in the Collaborator Sync channel on [Discord](https://discord.gg/NSMRVUbHmJ). `main` changes many times a day, so this is the only way others know.
+- **Look for the issue.** Search the [issues](https://github.com/racheltomlin19/AmericasLauncher/issues) and the [open pull requests](https://github.com/racheltomlin19/AmericasLauncher/pulls). If someone is already on it, help there.
+- **Say that you are on it.** Comment on the issue (or open a draft pull request) and mention it in the issue. `main` changes many times a day, so this is the only way others know.
 - **No issue yet?** Open one first for anything bigger than a small fix, so the change can be agreed before it is written.
 
 ## The change

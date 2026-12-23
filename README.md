@@ -1,30 +1,26 @@
-<h3 align="center">☕ <a href="https://buymeacoffee.com/americaslauncher">BUY ME A COFFEE</a></h3>
-<p align="center"><b>You can buy me a coffee to support and develop Americas Launcher. Remember, the Launcher is free and will always remain free!</b></p>
-<p align="center"><b><a href="docs/bnb-wallet.txt">BNB Smart Chain wallet (BEP-20)</a></b> (Only for AI membership purchases.)</p>
 
 <p align="center">
   <img src="docs/images/banner.svg" alt="Americas Launcher: the modern launcher for Windows" width="100%">
 </p>
 
 <p align="center">
-  <b><a href="https://github.com/isaac-btw/AmericasLauncher/releases/latest">Download the latest release</a></b> &nbsp;|&nbsp;
+  <b><a href="https://github.com/racheltomlin19/AmericasLauncher/releases/latest">Download the latest release</a></b> &nbsp;|&nbsp;
   <b><a href="#how-to-use">How to use</a></b> &nbsp;|&nbsp;
-  <b><a href="https://github.com/isaac-btw/AmericasLauncher/releases">What's new</a></b>
+  <b><a href="https://github.com/racheltomlin19/AmericasLauncher/releases">What's new</a></b>
 </p>
 
 <p align="center">
-  <a href="https://github.com/isaac-btw/AmericasLauncher/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/isaac-btw/AmericasLauncher?label=release&labelColor=3a3a3a&color=c42b1c"></a>
+  <a href="https://github.com/racheltomlin19/AmericasLauncher/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/racheltomlin19/AmericasLauncher?label=release&labelColor=3a3a3a&color=c42b1c"></a>
   <img alt="Platform: Windows 10/11 x64" src="https://img.shields.io/badge/Windows-10%2F11%20x64-0067c0?labelColor=3a3a3a">
   <img alt=".NET 8" src="https://img.shields.io/badge/.NET-8-512bd4?labelColor=3a3a3a">
-  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/isaac-btw/AmericasLauncher?labelColor=3a3a3a&color=c42b1c"></a>
-  <a href="https://discord.gg/NSMRVUbHmJ"><img alt="Discord" src="https://img.shields.io/badge/Discord-join%20us-5865f2?logo=discord&logoColor=white&labelColor=3a3a3a"></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/racheltomlin19/AmericasLauncher?labelColor=3a3a3a&color=c42b1c"></a>
 </p>
 
 <p align="center">
   <a href="docs/known-issues.md">Known issues</a> &nbsp;|&nbsp;
-  <a href="https://github.com/isaac-btw/AmericasLauncher/issues/new/choose">Report a bug</a> &nbsp;|&nbsp;
+  <a href="https://github.com/racheltomlin19/AmericasLauncher/issues/new/choose">Report a bug</a> &nbsp;|&nbsp;
   <a href="#installation">Installation</a> &nbsp;|&nbsp;
-  <a href="https://github.com/isaac-btw/AmericasLauncher-linux">Linux launcher</a>
+  <a href="https://github.com/racheltomlin19/AmericasLauncher-linux">Linux launcher</a>
 </p>
 
 <p align="center">
@@ -39,12 +35,12 @@
     <td align="center" width="33%" valign="top">
       <b>Windows</b> (this repository)<br>
       <img alt="Windows: working" src="https://img.shields.io/badge/status-working-2ea44f?labelColor=3a3a3a"><br>
-      <a href="https://github.com/isaac-btw/AmericasLauncher">AmericasLauncher</a>
+      <a href="https://github.com/racheltomlin19/AmericasLauncher">AmericasLauncher</a>
     </td>
     <td align="center" width="33%" valign="top">
       <b>Linux</b><br>
       <img alt="Linux: working" src="https://img.shields.io/badge/status-working-2ea44f?labelColor=3a3a3a"><br>
-      <a href="https://github.com/isaac-btw/AmericasLauncher-linux">AmericasLauncher-linux</a>, maintained by <a href="https://github.com/crypticcfrost">crypticcfrost</a>, open for pull requests
+      <a href="https://github.com/racheltomlin19/AmericasLauncher-linux">AmericasLauncher-linux</a>, maintained by <a href="https://github.com/crypticcfrost">crypticcfrost</a>, open for pull requests
     </td>
     <td align="center" width="33%" valign="top">
       <b>macOS</b><br>
@@ -102,7 +98,7 @@ The launcher fetches the build tools a runner needs (Git, the Visual Studio Buil
 
 ### Install and start
 
-1. Download `AmericasLauncher-vX.Y.Z-win-x64.zip` from the [Releases](https://github.com/isaac-btw/AmericasLauncher/releases/latest).
+1. Download `AmericasLauncher-vX.Y.Z-win-x64.zip` from the [Releases](https://github.com/racheltomlin19/AmericasLauncher/releases/latest).
 2. Unpack it into a folder of your own and run `AmericasLauncher.exe`. The release is self-contained, so no .NET install is needed.
 3. Follow [How to use](#how-to-use): pick your Game Folder, choose a runner and press **Install**.
 
@@ -276,7 +272,7 @@ In Steam: **Add a Game → Add a Non-Steam Game**, pick `AmericasLauncher.exe`, 
 You need the [.NET 8 SDK](https://dotnet.microsoft.com/download).
 
 ```powershell
-git clone https://github.com/isaac-btw/AmericasLauncher.git
+git clone https://github.com/racheltomlin19/AmericasLauncher.git
 cd AmericasLauncher/src/AmericasLauncher
 dotnet run
 ```

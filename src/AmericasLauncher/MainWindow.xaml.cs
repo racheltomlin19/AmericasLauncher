@@ -2090,7 +2090,7 @@ public partial class MainWindow : Window
     }
 
     private void GithubPageButton_Click(object sender, RoutedEventArgs e) =>
-        AmericasLauncher.Services.ExternalLink.Open("https://github.com/isaac-btw/AmericasLauncher");
+        AmericasLauncher.Services.ExternalLink.Open("https://github.com/racheltomlin19/AmericasLauncher");
 
     private void Hyperlink_RequestNavigate(object sender, RequestNavigateEventArgs e)
     {
@@ -2389,13 +2389,13 @@ public partial class MainWindow : Window
 
     private void Discord_Click(object sender, RoutedEventArgs e)
     {
-        try { AmericasLauncher.Services.ExternalLink.Open("https://discord.gg/NSMRVUbHmJ"); }
+        try { AmericasLauncher.Services.ExternalLink.Open("https://github.com/racheltomlin19/AmericasLauncher/discussions"); }
         catch (Exception ex) { LocBox.Show("Could not open browser: " + ex.Message, "Error", MessageBoxButton.OK, MessageBoxImage.Error); }
     }
 
     private void Discussions_Click(object sender, RoutedEventArgs e)
     {
-        try { AmericasLauncher.Services.ExternalLink.Open("https://github.com/isaac-btw/AmericasLauncher/discussions"); }
+        try { AmericasLauncher.Services.ExternalLink.Open("https://github.com/racheltomlin19/AmericasLauncher/discussions"); }
         catch (Exception ex) { LocBox.Show("Could not open browser: " + ex.Message, "Error", MessageBoxButton.OK, MessageBoxImage.Error); }
     }
 
