@@ -1,0 +1,89 @@
+name: Bug report
+description: Something in the launcher does not work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before you post, please read the [known issues](https://github.com/isaac-btw/AmericasLauncher/blob/main/docs/known-issues.md) and search the [open issues](https://github.com/isaac-btw/AmericasLauncher/issues). If your problem is already there, add a comment to it instead of opening a new one.
+
+        A question ("how do I...", "where is...") belongs in [Q&A](https://github.com/isaac-btw/AmericasLauncher/discussions/categories/q-a), not here.
+  - type: checkboxes
+    id: searched
+    attributes:
+      label: Checked first
+      options:
+        - label: I read the known issues and searched the open issues, and this is not there.
+          required: true
+        - label: I am on the newest release of the launcher.
+          required: true
+  - type: input
+    id: version
+    attributes:
+      label: Launcher version
+      description: Shown at the bottom of the sidebar.
+      placeholder: v3.2.1
+    validations:
+      required: true
+  - type: dropdown
+    id: runner
+    attributes:
+      label: Runner
+      description: The runner the problem is about.
+      options:
+        - Vodka
+        - Darner
+        - FoxHound
+        - ReVIctory
+        - VIctory - SandBar
+        - VIctory-bogdy
+        - MiniXS
+        - Original CNF
+        - Larpcity (Community CNF-Larp)
+        - Larp-AMD
+        - Gimzzy
+        - Custom runner
+        - None (the launcher itself)
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Part of the launcher
+      options:
+        - Install or build
+        - Starting the game
+        - Saves
+        - Mods
+        - Steam
+        - Settings
+        - Folders or storage
+        - Launcher update
+        - Translation
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: Graphics card
+      description: With the driver version, if you know it.
+      placeholder: RTX 4070, RX 7800 XT, Arc A770...
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        Paste the text from the launcher's log box. For a crash of the game, also the end of `%LOCALAPPDATA%\AmericasLauncher\logs\game.log`; for a crash of the launcher, `%LOCALAPPDATA%\AmericasLauncher\crash.log`.
+      render: text
+    validations:
+      required: false

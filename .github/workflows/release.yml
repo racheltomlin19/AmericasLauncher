@@ -1,0 +1,106 @@
+name: Build & Release
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    name: Build Windows Release
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+
+      # The tag (e.g. v1.7.0) is the single source of truth for the version shown in the app.
+      - name: Resolve version from tag
+        id: ver
+        shell: pwsh
+        run: |
+          $v = "${{ github.ref_name }}".TrimStart('v', 'V')
+          "version=$v" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
+
+      - name: Restore dependencies
+        run: dotnet restore src/AmericasLauncher/AmericasLauncher.csproj
+
+      - name: Publish (self-contained, single-file)
+        run: >
+          dotnet publish src/AmericasLauncher/AmericasLauncher.csproj
+          -c Release
+          -r win-x64
+          --self-contained true
+          -p:Version=${{ steps.ver.outputs.version }}
+          -p:PublishSingleFile=true
+          -p:IncludeNativeLibrariesForSelfExtract=true
+          -p:DebugType=none
+          -o publish
+
+      - name: Zip output
+        run: Compress-Archive -Path publish\* -DestinationPath AmericasLauncher-${{ github.ref_name }}-win-x64.zip
+
+      # These notes are also what the launcher shows in its "Updated to ..." popup.
+      - name: Prepare release notes
+        shell: pwsh
+        run: |
+          $file = "release-notes/${{ github.ref_name }}.md"
+          if (Test-Path $file) {
+            # The note files link each name, which GitHub does not count as a mention. A bare "@name" is linked
+            # by GitHub and lists the person under the release's contributors.
+            (Get-Content $file -Raw -Encoding utf8) -replace '\[(@[\w-]+)\]\(https://github\.com/[\w-]+/?\)', '$1' |
+              Set-Content notes.md -Encoding utf8 -NoNewline
+          } else {
+            "See the README for installation instructions: https://github.com/${{ github.repository }}#readme" | Out-File notes.md -Encoding utf8
+          }
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: Americas Launcher ${{ github.ref_name }}
+          body_path: notes.md
+          files: AmericasLauncher-${{ github.ref_name }}-win-x64.zip
+          draft: false
+          prerelease: false
+
+  # Posts the release notes of this tag to the Discord channel of DISCORD_RELEASE_WEBHOOK.
+  # Without the secret nothing is posted and the release is unaffected.
+  announce-discord:
+    name: Announce on Discord
+    needs: build-windows
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Post the release notes
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_RELEASE_WEBHOOK }}
+        run: python3 .github/scripts/discord.py release
+
+  # Issues that waited for a release are marked as fixed. (A release made by a workflow starts no other workflow, so
+  # this is a job here.)
+  mark-fixed:
+    name: Mark fixed issues
+    needs: build-windows
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Relabel the issues this release fixes
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/triage.py released

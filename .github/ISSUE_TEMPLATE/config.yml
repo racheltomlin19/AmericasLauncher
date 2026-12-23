@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Known issues
+    url: https://github.com/isaac-btw/AmericasLauncher/blob/main/docs/known-issues.md
+    about: The problems that are asked about most, with their answers. Please read this first.
+  - name: Question or help
+    url: https://github.com/isaac-btw/AmericasLauncher/discussions/categories/q-a
+    about: "\"How do I...\", \"where is...\", \"it does not start for me\": ask in Q&A."
+  - name: Discord
+    url: https://discord.gg/NSMRVUbHmJ
+    about: Chat with other users and the contributors.
+  - name: Linux launcher
+    url: https://github.com/isaac-btw/AmericasLauncher-linux/issues/new/choose
+    about: A problem with the Linux launcher goes to its own repository.

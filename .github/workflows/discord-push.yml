@@ -1,0 +1,24 @@
+name: Discord push
+
+# Posts every push to main (a merged pull request, a direct commit) to the Discord channel of
+# DISCORD_PUSH_WEBHOOK. Without the secret nothing is posted.
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: read   # to show which pull request the commits came from
+
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Post the commits
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_PUSH_WEBHOOK }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/discord.py push
