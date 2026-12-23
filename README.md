@@ -98,9 +98,13 @@ The launcher fetches the build tools a runner needs (Git, the Visual Studio Buil
 
 ### Install and start
 
-1. Download `AmericasLauncher-vX.Y.Z-win-x64.zip` from the [Releases](https://github.com/racheltomlin19/AmericasLauncher/releases/latest).
-2. Unpack it into a folder of your own and run `AmericasLauncher.exe`. The release is self-contained, so no .NET install is needed.
-3. Follow [How to use](#how-to-use): pick your Game Folder, choose a runner and press **Install**.
+### Windows — two ways to install
+
+**Setup (recommended).** Download `americaslauncher-3.6.0-setup.exe` from the [Releases](https://github.com/racheltomlin19/AmericasLauncher/releases/latest) page, run it, and you are done. The setup installs the launcher to your user folder, adds Start-menu shortcuts, and registers an uninstall entry — no manual unpacking.
+
+**Portable.** Download `AmericasLauncher-3.6.0-win-x64.zip`, unpack it into a folder of your own and run `AmericasLauncher.exe`. The release is self-contained, so no .NET install is needed. Use this one if you keep the launcher on a USB stick or a portable profile.
+
+Then follow [How to use](#how-to-use): pick your Game Folder, choose a runner and press **Install**.
 
 The launcher updates itself: it checks for a new version on startup, and the optional **Auto Update** switch installs it when the launcher opens.
 
