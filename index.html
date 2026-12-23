@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Americas Launcher — the modern launcher for Windows</title>
+<meta name="description" content="Americas Launcher sets up, updates and launches the community runners on your own PC. One install, Start-menu shortcuts, automatic updates.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/">Americas&nbsp;Launcher</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#install">Install</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-small" href="https://github.com/racheltomlin19/AmericasLauncher/releases/latest">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>One launcher for<br>your game library.</h1>
+      <p class="lead">Americas Launcher sets up, updates and launches the community runners on
+      your own PC. Pick your game folder, choose a runner, press <b>Install</b> — the launcher
+      takes care of the rest, from download to desktop shortcut.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://github.com/racheltomlin19/AmericasLauncher/releases/latest">Download for Windows</a>
+        <a class="btn" href="https://github.com/racheltomlin19/AmericasLauncher">View source</a>
+      </div>
+      <p class="fineprint">Windows 10 / 11 · x64 · No administrator rights required · Open source</p>
+    </div>
+    <div class="shot">
+      <div class="window">
+        <div class="titlebar"><span></span><span></span><span></span></div>
+        <div class="app">
+          <div class="side">
+            <div class="side-item active">Launch</div>
+            <div class="side-item">Runners</div>
+            <div class="side-item">Mods</div>
+            <div class="side-item">Saves</div>
+            <div class="side-item">Settings</div>
+          </div>
+          <div class="main">
+            <div class="card">
+              <div class="card-title">Runner · Series X preset</div>
+              <div class="bar"><i style="width:72%"></i></div>
+              <div class="status">Installing — 72% · verifying SHA-256</div>
+            </div>
+            <div class="card dim">
+              <div class="card-title">Ready · <b>Launch</b></div>
+              <div class="status">Auto-update on · last check 4 min ago</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="caption">The launcher home page. Runner cards show install state, updates and launch.</p>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="features">
+  <div class="wrap">
+    <h2>Everything in one place</h2>
+    <div class="grid">
+      <div class="feature"><h3>Setup in a minute</h3><p>A real installer: user-folder install, Start-menu shortcuts, uninstall entry. Or grab the portable zip for a USB stick.</p></div>
+      <div class="feature"><h3>Runner management</h3><p>Install, update and remove community runners from one page. Every download is size- and SHA-256-checked before it lands.</p></div>
+      <div class="feature"><h3>Automatic updates</h3><p>The launcher checks GitHub Releases on startup and can update itself, so you are always on the newest build.</p></div>
+      <div class="feature"><h3>Mods &amp; servers</h3><p>Browse mods and public servers per runner, with one-click install that keeps each runner's folders tidy.</p></div>
+      <div class="feature"><h3>Saves</h3><p>The Save page lists community saves and keeps your own backups safe in a versioned folder.</p></div>
+      <div class="feature"><h3>Respectful by design</h3><p>No ads, no telemetry, no bundled extras. The launcher only touches the folders you point it at.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="install" class="install">
+  <div class="wrap">
+    <h2>Install</h2>
+    <div class="steps">
+      <div class="step"><b>1</b><div><h4>Download</h4><p>Grab <code>americaslauncher-3.6.0-setup.exe</code> from the <a href="https://github.com/racheltomlin19/AmericasLauncher/releases/latest">Releases</a> page. Check it against <code>SHA256SUMS.txt</code> if you like.</p></div></div>
+      <div class="step"><b>2</b><div><h4>Run the setup</h4><p>It installs to <code>%LOCALAPPDATA%\Programs\AmericasLauncher</code> and starts the launcher when done. No admin prompt.</p></div></div>
+      <div class="step"><b>3</b><div><h4>Pick your runner</h4><p>Point the launcher at your game folder, choose a runner and press <b>Install</b>. The runner lands in its own folder and appears on the Launch page.</p></div></div>
+    </div>
+    <p class="portable">Prefer portable? <code>AmericasLauncher-3.6.0-win-x64.zip</code> is on the same release page — unpack and run.</p>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="wrap">
+    <h2>FAQ</h2>
+    <div class="qa"><h4>Does the launcher include any games?</h4><p>No. Americas Launcher does not include, download or distribute games, keys or console SDK files. It manages the community runners you point it at, on your own PC.</p></div>
+    <div class="qa"><h4>Why does my browser flag the download?</h4><p>New builds take time to build reputation with browsers. The setup is Authenticode-signed, and every release ships a <code>SHA256SUMS.txt</code> so you can verify what you downloaded.</p></div>
+    <div class="qa"><h4>Where does it install?</h4><p><code>%LOCALAPPDATA%\Programs\AmericasLauncher</code> for the setup, or wherever you unpack the portable zip. Runner data lives under <code>%LOCALAPPDATA%</code> as well — nothing is written outside your user profile.</p></div>
+    <div class="qa"><h4>How do I uninstall?</h4><p>Settings → Uninstall, or the standard Windows "Add or remove programs" entry the setup creates. The portable zip has no installer to remove — delete the folder.</p></div>
+    <div class="qa"><h4>Where do I report a problem?</h4><p>Open a thread in the repo's Discussions. Release notes for every version live in <code>release-notes/</code> in the source tree.</p></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Americas Launcher — open source under GPL-3.0.</span>
+    <span><a href="https://github.com/racheltomlin19/AmericasLauncher">GitHub</a> · <a href="https://github.com/racheltomlin19/AmericasLauncher/discussions">Discussions</a> · <a href="https://github.com/racheltomlin19/AmericasLauncher/releases">Releases</a></span>
+  </div>
+</footer>
+</body>
+</html>
